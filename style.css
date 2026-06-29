@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0d16;
+    color:#fff;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0b0d16,#121a35,#0b0d16);
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:700;
+    color:#4da3ff;
+    text-shadow:0 0 20px #1d8fff;
+}
+
+.hero h3{
+    margin-top:15px;
+    color:#ddd;
+}
+
+.hero p{
+    margin-top:25px;
+    font-size:20px;
+    color:#bbb;
+}
+
+.btn-primary{
+    background:#1d8fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #1d8fff;
+}
+
+section{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+.price-card{
+    background:#171c2f;
+    border-radius:20px;
+    padding:25px;
+    transition:.35s;
+    height:100%;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.price-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(29,143,255,.35);
+}
+
+.price-card h3{
+    text-align:center;
+    color:#4da3ff;
+    margin-bottom:25px;
+}
+
+.price-card ul{
+    list-style:none;
+    padding:0;
+}
+
+.price-card li{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    padding-bottom:12px;
+    font-size:15px;
+}
+
+.price-card span{
+    color:#33ff99;
+    font-weight:bold;
+}
+
+footer{
+    background:#111;
+    padding:60px 0;
+}
+
+footer h3{
+    color:#4da3ff;
+}
+
+.social{
+    margin-top:20px;
+}
+
+.social a{
+    color:white;
+    font-size:30px;
+    margin:0 15px;
+    transition:.3s;
+}
+
+.social a:hover{
+    color:#4da3ff;
+}
+
+.navbar{
+    backdrop-filter:blur(10px);
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#1d8fff;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:36px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.price-card{
+    margin-bottom:20px;
+}
+
+}
